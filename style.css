@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 24px;
+    padding: 48px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    max-width: 480px;
+    width: 100%;
+}
+
+.timer-display {
+    font-size: 72px;
+    font-weight: 300;
+    color: #1a1a2e;
+    letter-spacing: 4px;
+    margin-bottom: 40px;
+    font-variant-numeric: tabular-nums;
+}
+
+.timer-display .separator {
+    opacity: 0.6;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.btn {
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 14px 40px;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+}
+
+.btn-secondary {
+    background: #f0f0f0;
+    color: #333;
+    padding: 14px 32px;
+}
+
+.btn-secondary:hover {
+    background: #e0e0e0;
+}
+
+.btn-icon {
+    background: #f0f0f0;
+    color: #333;
+    padding: 14px 16px;
+    font-size: 20px;
+}
+
+.btn-icon:hover {
+    background: #e0e0e0;
+}
+
+.btn-small {
+    background: transparent;
+    color: #888;
+    padding: 6px 12px;
+    font-size: 14px;
+}
+
+.btn-small:hover {
+    color: #e74c3c;
+}
+
+.history-section {
+    text-align: left;
+}
+
+.history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.history-header h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+}
+
+.history-list {
+    list-style: none;
+    max-height: 200px;
+    overflow-y: auto;
+    border: 1px solid #eee;
+    border-radius: 12px;
+}
+
+.history-list li {
+    padding: 12px 16px;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 14px;
+    color: #555;
+}
+
+.history-list li:last-child {
+    border-bottom: none;
+}
+
+.history-list li.empty-message {
+    color: #aaa;
+    text-align: center;
+    padding: 24px;
+}
+
+.history-list .time-value {
+    font-weight: 600;
+    color: #333;
+    font-variant-numeric: tabular-nums;
+}
+
+.history-list .time-date {
+    font-size: 12px;
+    color: #aaa;
+    margin-left: 8px;
+}
+
+/* 全屏模式样式 */
+:fullscreen .container {
+    max-width: 100%;
+    height: 100vh;
+    border-radius: 0;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+:fullscreen .timer-display {
+    font-size: 120px;
+}
+
+:fullscreen .history-section {
+    display: none;
+}
+
+/* 响应式设计 */
+@media (max-width: 500px) {
+    .container {
+        padding: 32px 24px;
+    }
+
+    .timer-display {
+        font-size: 48px;
+    }
+
+    .controls {
+        flex-wrap: wrap;
+    }
+}

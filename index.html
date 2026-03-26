@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>计时器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="timer-display">
+            <span id="hours">00</span>
+            <span class="separator">:</span>
+            <span id="minutes">00</span>
+            <span class="separator">:</span>
+            <span id="seconds">00</span>
+        </div>
+
+        <div class="controls">
+            <button id="startPauseBtn" class="btn btn-primary">开始</button>
+            <button id="resetBtn" class="btn btn-secondary">重置</button>
+            <button id="fullscreenBtn" class="btn btn-icon" title="全屏">⛶</button>
+        </div>
+
+        <div class="history-section">
+            <div class="history-header">
+                <h3>历史记录</h3>
+                <button id="clearHistoryBtn" class="btn btn-small">清除</button>
+            </div>
+            <ul id="historyList" class="history-list">
+                <li class="empty-message">暂无记录</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
